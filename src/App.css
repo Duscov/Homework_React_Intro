@@ -1,0 +1,120 @@
+.greeting-box {
+    margin-top: 20px;
+}
+
+body {
+    background: linear-gradient(to right, #f8f9fa, #e0f7fa);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    text-align: center;
+}
+/*Общее оформление страницы:
+background: linear-gradient(...) — плавный градиент от светло-серого к светло-бирюзовому.
+font-family — задаёт читаемый, "легкий" шрифт.
+padding: 20px — отступы от краёв экрана.
+text-align: center — выравнивание всего содержимого по центру.
+ */
+
+h1 {
+    color: #2e7d32;
+    animation: fadeIn 2s ease-in-out;
+}
+/*Заголовок h1:
+Зелёный цвет #2e7d32 — сочный, но не ядовитый.
+animation: fadeIn — заголовок "выплывает" при загрузке страницы.
+ */
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+/*Обёртка компонента App:
+flex-direction: column — вертикальное расположение компонентов.
+gap: 30px — расстояние между блоками (удобно, красиво).
+align-items: center — выравнивание всех вложенных элементов по центру.
+ */
+
+table {
+    border-collapse: collapse;
+    width: 60%;
+    margin: auto;
+    background-color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+/* Стили для таблицы:
+border-collapse: collapse — убирает двойные границы.
+width: 60% + margin: auto — таблица центрируется.
+box-shadow — лёгкая тень создаёт "воздушность", глубину.
+ */
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+/*Стили ячеек таблицы:
+padding делает текст внутри ячеек читаемым.
+border: 1px solid #ddd — границы лёгкие, не слишком навязчивые.
+text-align: center — выравнивание содержимого по центру.
+ */
+
+th {
+    background-color: #4caf50;
+    color: white;
+}
+/* Заголовки таблицы (<th>):
+Ярко-зелёный фон + белый текст — читается хорошо и выделяется.
+ */
+
+.counter-btn {
+    padding: 10px 20px;
+    margin: 10px;
+    background-color: #0288d1;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* Кнопки счётчика и приветствия:
+Приятный синий фон, белый текст.
+Скруглённые края (border-radius) делают кнопки "дружелюбными".
+cursor: pointer — курсор меняется на "руку", когда наводишься.
+ */
+
+
+.counter-btn:hover {
+    background-color: #0277bd;
+}
+/*Ховер-эффект:
+Немного более тёмный синий при наведении мышки — стандартный и понятный юзер-опыт.
+ */
+
+input {
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+/* Поле ввода имени:
+Оформлено так, чтобы быть заметным и вписываться в общий стиль.
+Отступ справа, чтобы не прилипало к кнопке
+ */
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/*Анимация появления:
+fadeIn используется для заголовка h1, делает его плавно появляющимся снизу вверх.
+Приятный первый визуальный эффект при открытии страницы.
+ */
+
+.gif-container {
+    margin-top: 20px;
+}
+/*Отступ сверху для гифки:
+Просто создаёт визуальную дистанцию между контентом и гифкой.
+ */
